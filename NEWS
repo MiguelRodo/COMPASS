@@ -1,3 +1,13 @@
+COMPASS 1.52.0.9001 (SATVILab downstream build)
+==============================================
+* Based on Bioconductor RELEASE_3_24 COMPASS 1.52.0 at
+  https://github.com/bioc/COMPASS/tree/1388cc47b34e88176aa47689c9bd8997b37b1ea1
+* Miguel Rodo applied the R 4.6 patch from https://github.com/RGLab/COMPASS/pull/86
+  (850d4ca8b2de8b663f62e8b934d7ce7dc84ae8d6). Four reshape helpers use public
+  accessors in place of DATAPTR and STRING_PTR. Added type and missing-value
+  tests. Model code, authorship and the Artistic License 2.0 are unchanged.
+* Downstream source and build issues: https://github.com/SATVILab/SATVILab.r-universe.dev/issues/3
+
 COMPASS 1.19.4
 ==============
 * Fixed a bug in the FunctionalityScore and PolyfunctionalityScore APIs when `markers=` argument is passed in and not null. 
